@@ -47,12 +47,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - One statement of fee privacy on Alpha (`FEE_PRIVACY`) for the web and the wallet; one screen that said the sender was hidden is corrected; an FPC evaluation (no change, no sponsoring).
 - Alerts from measured data (payment failures, send failures, a stalled node), a `/status` page with measured data only, and the first incident drill.
 - Internal security review 2. The closed alpha gate is now enforced before an agreement is opened (R2-1); cap, budget, CSV and lock fixes. It is not an audit; `audit` stays `null`.
-- Aztec questions Q1, Q2, Q4, Q5 with repository evidence, and a forum draft for Stefan.
+- Aztec questions Q1, Q2, Q4, Q5 with repository evidence, and a forum draft for the operator.
 - A cUSDC wallet slot behind its nine gates, without changing test-network readiness.
 
 ### Closed alpha gates and one source of truth (19 November 2026)
 
-- HLC is a test token with no monetary value (PA-1). The token model is withdrawn, and the wallet labels HLC a test token. A new instance named "HLC Test Token" is prepared for Stefan to deploy (`docs/alpha/HLC_REDEPLOY_RUNBOOK.md`). The read-only preflight checks the on-chain name.
+- HLC is a test token with no monetary value (PA-1). The token model is withdrawn, and the wallet labels HLC a test token. A new instance named "HLC Test Token" is prepared for the operator to deploy (`docs/alpha/HLC_REDEPLOY_RUNBOOK.md`). The read-only preflight checks the on-chain name.
 - No route claims "Humanity Ledger Corporation". The unused paid-API routes are removed.
 - HLC cannot be distributed until `closedAlpha.distributor` records who distributes it (MiCA art. 4(1)(a)).
 - Tester admission needs the signed terms (three boxes, hashed) and the operator's sanctions and age checks. These fields are deleted 6 months after the alpha.

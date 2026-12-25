@@ -6,7 +6,7 @@
  *   - One per account. Unique in the world: the database holds the canonical form under a unique
  *     index, so two accounts can never save the same name, even when they try at the same instant.
  *   - Canonical form = lowercase ASCII. Only a–z, 0–9 and "_", plus an optional ".digits" ending
- *     (stefan, stefan_c, stefan.01). ASCII only, so no look-alike letters from other scripts can
+ *     (marina, marina_c, marina.01). ASCII only, so no look-alike letters from other scripts can
  *     imitate someone else's name.
  *   - Found by exact name only. Nobody can list the directory by typing a few letters.
  *   - A profile link (and its QR code) carries a random token, not the name. Resetting the link

@@ -1,6 +1,6 @@
 # Documentation index
 
-Estado: vigente · Fecha: 19/11/2026 · Dueño: Stefan Antonio Cirisanu · Fuente de verdad: este archivo
+Estado: vigente · Fecha: 19/11/2026 · Dueño: el operador · Fuente de verdad: este archivo
 
 One entry per document that is current. Where two documents cover a topic, [INTEGRATION_MAP.md](INTEGRATION_MAP.md)
 says which one is the source. The words to use and to avoid are in [GLOSSARY.md](GLOSSARY.md).
@@ -8,7 +8,7 @@ says which one is the source. The words to use and to avoid are in [GLOSSARY.md]
 ## Decisions
 
 - [alpha/OPERATOR_DECISIONS.md](alpha/OPERATOR_DECISIONS.md): OD-1 to OD-10, OD-4 amended, PA-1.
-- [PENDING_STEFAN.md](PENDING_STEFAN.md): what waits for Stefan.
+- [PENDING_OPERATOR.md](PENDING_OPERATOR.md): what waits for the operator.
 - [AZTEC_DECISIONS.md](AZTEC_DECISIONS.md): Q1 to Q10, open until Aztec Labs answers.
 
 ## Runbooks
@@ -21,8 +21,8 @@ says which one is the source. The words to use and to avoid are in [GLOSSARY.md]
 - [alpha/TERMS_PUBLISHING.md](alpha/TERMS_PUBLISHING.md): publishing the signed terms and their hash.
 - [alpha/PURGE_CRON.md](alpha/PURGE_CRON.md): the daily purge of admission data.
 - [aztec/FPC_EVALUATION.md](aztec/FPC_EVALUATION.md): private fee payment on Alpha, evaluated (no change).
-- [aztec/FORUM_DRAFT_2026-11-19.md](aztec/FORUM_DRAFT_2026-11-19.md): four questions for Stefan to post.
-- [plan/REPORT_2026-11-19.md](plan/REPORT_2026-11-19.md): packages 0-10, what is done and what waits on Stefan or counsel.
+- [aztec/FORUM_DRAFT_2026-11-19.md](aztec/FORUM_DRAFT_2026-11-19.md): four questions for the operator to post.
+- [plan/REPORT_2026-11-19.md](plan/REPORT_2026-11-19.md): packages 0-10, what is done and what waits on the operator or counsel.
 
 ## Legal (drafts until counsel signs, OD-8)
 

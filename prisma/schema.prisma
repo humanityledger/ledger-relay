@@ -1931,7 +1931,7 @@ model AlphaMember {
   retainUntil           DateTime?
 }
 
-/// A Fee Juice grant to a tester (package 5, OD-9). Stefan makes the grant with his own keys; this
+/// A Fee Juice grant to a tester (package 5, OD-9). The operator makes the grant with his own keys; this
 /// row records what he reports, after the transaction is found on the network, read-only.
 /// Admins only (/api/alpha/fee-juice-grants). Exported as CSV for the tax adviser.
 model FeeJuiceGrant {
