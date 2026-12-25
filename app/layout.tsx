@@ -126,7 +126,7 @@ export const metadata = {
   category: 'Technology',
 
   other: {
-    'copyright': 'Copyright 2024-2026 Stefan Antonio Cirisanu and the Humanity Ledger contributors. MIT OR Apache-2.0.',
+    'copyright': 'Copyright 2024-2026 Ledger Chat and its contributors. MIT OR Apache-2.0.',
     'author': 'Humanity Ledger',
     'owner': 'Humanity Ledger',
     'reply-to': 'humanityledger@icloud.com',

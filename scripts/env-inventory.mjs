@@ -39,7 +39,7 @@ const PURPOSE = {
   NEXT_PUBLIC_E2E_HARNESS: 'Test builds only: "1" serves /chat?e2e=settings for the WebKit Settings test. Never set in production.',
   NEXT_PUBLIC_STATUS_NOTICE: 'Optional one-line notice under the landing navigation (an incident, a payments pause). Empty: no strip.',
   ALPHA_INVITE_PEPPER: 'Server secret (at least 32 characters) for the HMAC of closed alpha invitation codes. Empty: /api/alpha/redeem answers 503.',
-  ALPHA_ADMINS: 'Comma-separated Ethereum addresses allowed to create invitations with scripts/alpha/invites.mjs (OD-4: Stefan only).',
+  ALPHA_ADMINS: 'Comma-separated Ethereum addresses allowed to create invitations with scripts/alpha/invites.mjs (OD-4: the operator only).',
   NEXT_PUBLIC_AZTEC_L1_FROM_BLOCK: 'L1 block where Fee Juice claim recovery starts scanning.',
   NEXT_PUBLIC_ZK_MODE: 'disabled | testnet | mainnet | demo. "demo" runs local simulations and is refused in production and on Alpha.',
   AZTEC_VALUE_MODE: '"exits-only" stops new value without a deploy (read at every value action). Empty or "open": normal.',

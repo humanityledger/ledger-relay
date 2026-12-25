@@ -29,7 +29,7 @@ export async function GET(req: NextRequest) {
   }
 
   // "@" is shown only for a real username (unique, lib/chat/usernames.ts). A display name is not
-  // unique, so it is never dressed up as a handle: two people can both be called "Stefan".
+  // unique, so it is never dressed up as a handle: two people can both be called "Marina".
   const usernames = new Map<string, string>();
   const formatUser = (u: any, exact = false) => {
     const resolvedName =

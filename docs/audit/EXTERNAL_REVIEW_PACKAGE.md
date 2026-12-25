@@ -26,4 +26,4 @@
   - one invariant list per contract;
   - a reproduction guide that someone outside the project can follow in under 30 minutes;
   - narrowing the CSP (R2-6).
-- Choosing and contracting a reviewer is Stefan's decision. Nothing in the repository names one.
+- Choosing and contracting a reviewer is the operator's decision. Nothing in the repository names one.
